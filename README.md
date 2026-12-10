@@ -1,6 +1,6 @@
 # Customer Support Ticket Classifier
 
-# Customer Support Ticket Classification using NLP
+
 
 ## Project Overview
 
